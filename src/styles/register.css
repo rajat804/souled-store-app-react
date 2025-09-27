@@ -1,0 +1,43 @@
+.register-input {
+    border-radius: 7px;
+    padding: 4px 7px;
+    border: 2px solid #e2e8f0;
+    transition: border-color 0.3s;
+    font-size: 1rem;
+    display: block;
+    width: 100%;
+}
+
+.register-input:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 3px rgba(50, 225, 47, 0.2);
+    outline: none;
+}
+.form-submit-btn {
+    /* display: inline-block; */
+    /* width: max-content; */
+    padding: 8px 16px;
+    background: #2f3542;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 400;
+    transition: all 0.3s ease;
+}
+
+.form-submit-btn:hover {
+    background: #32e12f;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(50, 225, 47, 0.4);
+}
+@media screen and (max-width: 640px) {
+    .form-main-bxo{
+        width: 100% !important;
+    }
+}
+@media screen and (min-width: 640px) and (max-width: 992px){
+    .form-main-bxo{
+        width: 78vw !important;
+    }
+}

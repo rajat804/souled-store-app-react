@@ -1,0 +1,88 @@
+[
+    {
+        "id": 51,
+        "name": "Fumes NX: Oasis",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753441411_6568912.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753441433_2597427.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753424649_9997624.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753424649_7687248.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2099,
+        "discount": 45,
+        "finalPrice": 1154,
+        "sizes": [
+            "UK 6",
+            "UK 7",
+            "UK 8",
+            "UK 9",
+            "UK 10",
+            "UK 11"
+
+        ],
+    "category" : "SNEAKER"
+    },
+    {
+        "id": 52,
+        "name": "Fumes NX: Storm",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753451674_3822127.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753423709_6110699.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753423709_5510356.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753423709_5940275.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2099,
+        "discount": 45,
+        "finalPrice": 1154,
+        "sizes": [
+            "UK 6",
+            "UK 7",
+            "UK 8",
+            "UK 9",
+            "UK 10",
+            "UK 11"
+
+        ],
+    "category" : "SNEAKER"
+    },
+    {
+        "id": 53,
+        "name": "Hydros: Deadpool 2.0",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753253363_4678692.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753336636_5230168.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753253363_4809886.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753253363_8210051.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2099,
+        "discount": 45,
+        "finalPrice": 1154,
+        "sizes": [
+            "UK 6",
+            "UK 7",
+            "UK 8",
+            "UK 9",
+            "UK 10",
+            "UK 11"
+
+        ],
+    "category" : "SNEAKER"
+    },
+    {
+        "id": 54,
+        "name": "Urban Blaze: White",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1726228002_5830503.jpg?v=2",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1726228002_4025280.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1726228002_2743578.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1726228002_9238557.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2099,
+        "discount": 45,
+        "finalPrice": 1154,
+        "sizes": [
+            "UK 6",
+            "UK 7",
+            "UK 8",
+            "UK 9",
+            "UK 10",
+            "UK 11"
+
+        ],
+    "category" : "SNEAKER"
+    }
+]
+
+

@@ -1,0 +1,33 @@
+.checkout-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.checkout-product-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.checkout-summary-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.checkout-total-price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #28a745;
+}
+
+.checkout-btn-payment {
+    font-size: 1.2rem;
+    padding: 12px;
+}

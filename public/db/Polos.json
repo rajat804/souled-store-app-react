@@ -1,0 +1,182 @@
+[
+    {
+        "id": 31,
+        "name": "TSS Originals: Furious Dragon",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713943281_2279705.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713943281_3000776.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713943281_3706927.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713943281_5530199.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2099,
+        "discount": 25,
+        "finalPrice": 1574,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 32,
+        "name": "Spider-Man: Miles Morales",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1751113901_9621425.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1751113975_4403567.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1751108773_9157618.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1751108773_1222217.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1799,
+        "discount": 10,
+        "finalPrice": 1619,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 33,
+        "name": "Iron Man: Stark Industries",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748327621_8369845.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748327621_2360168.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748327621_2049844.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748327621_5880122.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2199,
+        "discount": 30,
+        "finalPrice": 1539,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 34,
+        "name": "Solids: White & Berry Colourblock",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1731995087_6296075.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1731995087_6751897.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1731995087_4279138.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "",
+        "price": 1299,
+        "discount": 15,
+        "finalPrice": 1104,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 35,
+        "name": "Bugs Bunny: Classic",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746771723_3010211.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1745913160_5082742.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1745913160_5304635.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1745913160_2215699.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1699,
+        "discount": 20,
+        "finalPrice": 1359,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 36,
+        "name": "Peanuts: Snoopy",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1749037098_2874298.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1749037098_7242207.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1749037098_8033756.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1749037098_2485487.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1999,
+        "discount": 10,
+        "finalPrice": 1799,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 37,
+        "name": "Stripes: Timeless Noir",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1719220331_6971375.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1719220331_1085507.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1719220344_7467053.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1719220353_5131234.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1399,
+        "discount": 15,
+        "finalPrice": 1189,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 38,
+        "name": "Jacqaurd: Olive",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1752063759_2099670.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1752063759_1767532.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1752063759_9371390.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1752063759_9907237.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1899,
+        "discount": 35,
+        "finalPrice": 1234,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 39,
+        "name": "Textured Stripes: Olive Timber",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746852548_6629256.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746852548_5179066.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746852548_2894210.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746852548_3679105.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1399,
+        "discount": 20,
+        "finalPrice": 1119,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    },
+    {
+        "id": 40,
+        "name": "TSS Originals: Topaz Tint",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1752842363_8228376.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1720697381_9492918.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1720697381_1058253.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1720697381_9539639.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2299,
+        "discount": 40,
+        "finalPrice": 1379,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "POLOS"
+    }
+]

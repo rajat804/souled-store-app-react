@@ -1,0 +1,177 @@
+.fashion {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 0 20px;
+        }
+        
+       .fashion h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #2f3542;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #ff6b6b, #ff4757, #32e12f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #747d8c;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .category-card {
+            position: relative;
+            height: 280px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+        }
+        
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+        
+        .category-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .category-card:hover .category-image {
+            transform: scale(1.05);
+        }
+        
+        .category-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.7) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 25px;
+            color: white;
+            transition: background 0.4s ease;
+        }
+        
+        .category-card:hover .category-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.85) 100%);
+        }
+        
+        .category-name {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.4s ease;
+        }
+        
+        .category-card:hover .category-name {
+            transform: translateY(-5px);
+        }
+        
+        .shop-link {
+            display: inline-block;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.4s ease;
+        }
+        
+        .category-card:hover .shop-link {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .shop-link i {
+            margin-left: 8px;
+            transition: transform 0.3s ease;
+        }
+        
+        .shop-link:hover i {
+            transform: translateX(5px);
+        }
+        
+        /* Custom hover effects for each category */
+        .category-card:nth-child(1):hover { background-color: rgba(255, 107, 107, 0.1); }
+        .category-card:nth-child(2):hover { background-color: rgba(46, 134, 222, 0.1); }
+        .category-card:nth-child(3):hover { background-color: rgba(255, 159, 67, 0.1); }
+        .category-card:nth-child(4):hover { background-color: rgba(0, 210, 211, 0.1); }
+        .category-card:nth-child(5):hover { background-color: rgba(29, 209, 161, 0.1); }
+        .category-card:nth-child(6):hover { background-color: rgba(95, 39, 205, 0.1); }
+        .category-card:nth-child(7):hover { background-color: rgba(255, 71, 87, 0.1); }
+        .category-card:nth-child(8):hover { background-color: rgba(50, 225, 47, 0.1); }
+        .category-card:nth-child(9):hover { background-color: rgba(241, 196, 15, 0.1); }
+        .category-card:nth-child(10):hover { background-color: rgba(155, 89, 182, 0.1); }
+        .category-card:nth-child(11):hover { background-color: rgba(45, 152, 218, 0.1); }
+        .category-card:nth-child(12):hover { background-color: rgba(235, 77, 75, 0.1); }
+        
+        /* Responsive design */
+        @media (max-width: 992px) {
+           .fashion h1 {
+                font-size: 3rem;
+            }
+            
+            .categories-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+        }
+        
+        @media (max-width: 768px) {
+           .fashion h1 {
+                font-size: 2.5rem;
+            }
+            
+            .subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .category-card {
+                height: 250px;
+            }
+            
+            .category-name {
+                font-size: 1.6rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .fashion {
+                margin-bottom: 30px;
+            }
+            
+           .fashion h1 {
+                font-size: 2.2rem;
+            }
+            
+            .categories-grid {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+            }
+            
+            .category-card {
+                height: 300px;
+            }
+        }

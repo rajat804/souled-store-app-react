@@ -1,0 +1,182 @@
+[
+    {
+        "id": 41,
+        "name": "FCB: Matchday Shorts",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1714991149_5606164.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713424568_1508416.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713424568_2587329.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713424568_1899393.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2099,
+        "discount": 25,
+        "finalPrice": 1574,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 42,
+        "name": "Denim Shorts: Sleek Black",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748929757_4668576.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748929757_6651665.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748929757_8923911.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748929757_3233443.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1499,
+        "discount": 67,
+        "finalPrice": 999,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 43,
+        "name": "Colourblock: Steel",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748628695_2708111.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748628695_2228498.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748628695_2584915.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1748628695_9420883.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1599,
+        "discount": 20,
+        "finalPrice": 1279,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 44,
+        "name": "Denim Shorts: Almond",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1749551278_7702813.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1749551278_9548215.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1749551278_8417912.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1749551278_7587723.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1699,
+        "discount": 25,
+        "finalPrice": 1274,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 45,
+        "name": "Punisher: Sprayed Logo",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1735319989_9221332.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1735319989_2503531.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1735319989_3752565.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1735319989_9072518.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1799,
+        "discount": 30,
+        "finalPrice": 1259,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 46,
+        "name": "TSS Originals: Beige Factor",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1745907933_8768707.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1745673258_6716842.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1745673258_3243471.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1745673258_1518862.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1899,
+        "discount": 35,
+        "finalPrice": 1234,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 47,
+        "name": "TSS Originals: Black Camo",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1700302384_4837918.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1700302384_7903052.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1700302384_1401011.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1700302384_5554111.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2099,
+        "discount": 45,
+        "finalPrice": 1154,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 48,
+        "name": "TSS Originals: Dragon",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1734705189_5815583.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1735363172_2508963.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1734705189_9705339.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1734705189_6766869.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2199,
+        "discount": 50,
+        "finalPrice": 1099,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 49,
+        "name": "Vintage Wash: Emerald",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746269946_1281701.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746269946_8084276.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746269946_6758924.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746269946_7130345.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2299,
+        "discount": 55,
+        "finalPrice": 1034,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    },
+    {
+        "id": 50,
+        "name": "Naruto: 10",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1739514910_1617152.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1739514910_2461615.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1739514910_2299951.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1739514910_3176052.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2399,
+        "discount": 60,
+        "finalPrice": 959,
+        "sizes": [
+            28,
+            30,
+            32,
+            34
+        ],
+        "category": "SHORT"
+    }
+]

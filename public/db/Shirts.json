@@ -1,0 +1,183 @@
+[
+    {
+        "id": 21,
+        "name": "lvy Green Cotton Linen",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1739601355_1530610.jpg?format=webp&w=300&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1739601355_2212963.jpg?format=webp&w=300&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1739601355_4572334.jpg?format=webp&w=300&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1739601355_4830877.jpg?format=webp&w=300&dpr=2.0",
+        "price": 1999,
+        "discount": 25,
+        "finalPrice": 1499,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 22,
+        "name": "Harry Potter: Hogwarts Grid",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746599643_3105082.jpg?format=webp&w=480&dpr=1.3",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746599643_3533899.jpg?format=webp&w=300&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746599643_8509575.jpg?format=webp&w=300&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1746599643_9478756.jpg?format=webp&w=300&dpr=2.0",
+        "price": 2199,
+        "discount": 30,
+        "finalPrice": 1539,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 23,
+        "name": "Cotton Linen Utility Set: Grey",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/Grey-Mist-Cotton-Linen-co-ord-set-12025_07_02-23-25-51.jpg?format=webp&w=480&dpr=1.3",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/Grey-Mist-Cotton-Linen-co-ord-set-22025_07_02-23-25-51.jpg?format=webp&w=300&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/Grey-Mist-Cotton-Linen-co-ord-set-42025_07_02-23-25-51.jpg?format=webp&w=300&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/Grey-Mist-Cotton-Linen-co-ord-set-32025_07_02-23-25-51.jpg?format=webp&w=300&dpr=2.0",
+        "price": 2499,
+        "discount": 20,
+        "finalPrice": 1999,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 24,
+        "name": "TSS Originals: Tropic Tails",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1751692608_6666852.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1751692608_1847860.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1751692608_4850832.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1751692608_8887448.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1799,
+        "discount": 15,
+        "finalPrice": 1529,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 25,
+        "name": "Avatar: Everything's Connected",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753167701_5457907.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753167701_3428985.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753167701_6280639.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1753167701_1083548.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1899,
+        "discount": 10,
+        "finalPrice": 1709,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 26,
+        "name": "Cotton Linen: Coral Peach",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1712574694_1119733.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1692364018_4220199.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1692364018_9095269.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1731389744_1234543.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2099,
+        "discount": 20,
+        "finalPrice": 1679,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 27,
+        "name": "Striped Sienna Cotton Linen",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1738067130_6501375.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1738067130_2819975.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1738067130_1016067.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1738067130_9317363.jpg?format=webp&w=480&dpr=2.0",
+        "price": 1599,
+        "discount": 10,
+        "finalPrice": 1439,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 28,
+        "name": "Cotton Linen: Berry",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713860734_6695773.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713860734_1967253.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713860734_7668196.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1713860734_9463512.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2299,
+        "discount": 25,
+        "finalPrice": 1724,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 29,
+        "name": "Plaid: Gulf Coast",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1709704525_4506288.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1709704525_5876735.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1709704525_1659182.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1709704525_2090184.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2399,
+        "discount": 30,
+        "finalPrice": 1679,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    },
+    {
+        "id": 30,
+        "name": "Textured Shirt: Mudbrown",
+        "image": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1718277200_5462527.jpg?format=webp&w=480&dpr=2.0",
+        "image_two": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1717485638_8528345.jpg?format=webp&w=480&dpr=2.0",
+        "image_three": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1717485638_4376831.jpg?format=webp&w=480&dpr=2.0",
+        "image_four": "https://prod-img.thesouledstore.com/public/theSoul/uploads/catalog/product/1717485638_1281173.jpg?format=webp&w=480&dpr=2.0",
+        "price": 2199,
+        "discount": 35,
+        "finalPrice": 1429,
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+    "category" : "SHIRT"
+    }
+]

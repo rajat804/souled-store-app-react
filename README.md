@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+# 🛍️ The Souled Store Clone (React + Bootstrap + CSS)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern **E-commerce website** built using **React.js, Bootstrap, and CSS**.  
+This project is a front-end implementation of an online shopping platform inspired by **The Souled Store**, featuring product categories, search, cart, wishlist, checkout, authentication, and static pages like About Us, Contact, and FAQ.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+- **Authentication**
+  - User Registration & Login
+  - Local Storage-based session management
+  - Logout functionality
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Navbar & Routing**
+  - Responsive **Navbar** with social media icons
+  - Active menu highlighting for the current page
+  - Search functionality with query-based results
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Products**
+  - Category-wise product listing
+  - Product details page with dynamic routing
+  - Wishlist and Add to Cart functionality
+  - Buy Now & Cart Remove buttons
 
-### `npm test`
+- **Cart & Checkout**
+  - Add/Remove items from cart
+  - Discount calculation
+  - Total price display
+  - Address management with `AddAddress`
+  - Checkout page with order summary
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Static Pages**
+  - About Us
+  - Contact Us (form with input fields)
+  - FAQ Page
+  - Home Page (with top swiper / banners)
 
-### `npm run build`
+- **UI & UX**
+  - Fully responsive using **Bootstrap 5**
+  - Custom CSS for styling
+  - Mobile-friendly navigation
+  - Swiper integration for home page sliders
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Technologies Used
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **React.js** (Frontend framework)
+- **React Router DOM** (Navigation & Routing)
+- **Bootstrap 5** (UI components & responsiveness)
+- **CSS3** (Custom styling)
+- **FontAwesome Icons**
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 📂 Folder Structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+the-souled-store-clone/
+│
+├── public/
+│ ├── db/ # JSON data for products
+│ └── index.html
+│
+├── src/
+│ ├── auth/ # Authentication components
+│ │ ├── Login.jsx
+│ │ ├── Register.jsx
+│ │ ├── AddAddress.jsx
+│ │ ├── AddToCartButton.jsx
+│ │ ├── BuyNowButton.jsx
+│ │ └── CartRemove.jsx
+│ │
+│ ├── components/ # Shared UI components
+│ │ ├── Checkout.jsx
+│ │ ├── Footer.jsx
+│ │ ├── HomeTopSwiper.jsx
+│ │ ├── Navbar.jsx
+│ │ └── WishlistButton.jsx
+│ │
+│ ├── pages/ # Application Pages
+│ │ ├── AboutUs.jsx
+│ │ ├── CartPage.jsx
+│ │ ├── ContactUs.jsx
+│ │ ├── Faq.jsx
+│ │ ├── Home.jsx
+│ │ ├── ProductList.jsx
+│ │ ├── ProductDetails.jsx
+│ │ └── WishlistPage.jsx
+│ │
+│ ├── styles/ # Custom CSS files
+│ ├── App.js # Main app with routes
+│ └── index.js
+│
+└── package.json

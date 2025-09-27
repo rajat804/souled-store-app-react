@@ -1,0 +1,52 @@
+[
+    {
+        "id" : "1",
+        "name" : "oversize T shirts",
+        "image" : ""
+    },
+    {
+        "id" : "2",
+        "name" : "all bottoms",
+        "image" : ""
+    },{
+        "id" : "3",
+        "name" : "shirts",
+        "image" : ""
+    },{
+        "id" : "4",
+        "name" : "polos",
+        "image" : ""
+    },{
+        "id" : "5",
+        "name" : "shorts",
+        "image" : ""
+    },{
+        "id" : "6",
+        "name" : "sneakers",
+        "image" : ""
+    },{
+        "id" : "7",
+        "name" : "boxers",
+        "image" : ""
+    },{
+        "id" : "8",
+        "name" : "backpack",
+        "image" : ""
+    },{
+        "id" : "9",
+        "name" : "socks",
+        "image" : ""
+    },{
+        "id" : "10",
+        "name" : "slides and clogs",
+        "image" : ""
+    },{
+        "id" : "11",
+        "name" : "jacket",
+        "image" : ""
+    },{
+        "id" : "12",
+        "name" : "perfumes",
+        "image" : ""
+    }
+]
